@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ───────────────────────────────────────────────────────────────
+   Theme tokens. Each value is an "R G B" triple (no commas) so
+   Tailwind's rgb(var(--x) / <alpha-value>) pattern can apply
+   opacity modifiers like bg-ink-2/60 on top of either theme.
+
+   Dark  = abyss ink + doubloon gold + wax-seal red (default).
+   Light = sail white + Straw Hat crew colors: terracotta red,
+           the blues of the East Blue/Grand Line, straw-hat
+           yellow, and ship's-wheel leather brown.
+   ─────────────────────────────────────────────────────────────── */
+
+:root {
+  color-scheme: dark;
+
+  --color-ink: 11 20 29;
+  --color-ink-2: 18 34 50;
+  --color-ink-3: 27 50 71;
+
+  --color-parchment: 231 219 189;
+  --color-parchment-dim: 216 201 162;
+
+  --color-gold: 199 154 68;
+  --color-gold-bright: 227 187 102;
+  --color-gold-dim: 138 107 46;
+
+  --color-seal: 143 58 50;
+  --color-seal-bright: 177 76 65;
+
+  --color-foam: 234 240 242;
+  --color-mist: 147 167 184;
+  --color-deepink: 20 31 41;
+
+  --color-flag: 199 154 68;
+
+  /* Constant across both themes — "printed ink" for text on paper
+     surfaces (the Wanted poster cards). Paper is light in both themes,
+     so this doesn't need to flip like --color-deepink does. */
+  --color-poster-ink: 40 26 18;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-ink: 254 254 254;
+  --color-ink-2: 238 246 253;
+  --color-ink-3: 214 229 242;
+
+  --color-parchment: 235 219 179;
+  --color-parchment-dim: 224 201 148;
+
+  --color-gold: 200 71 44;
+  --color-gold-bright: 218 90 62;
+  --color-gold-dim: 155 54 32;
+
+  --color-seal: 16 94 221;
+  --color-seal-bright: 88 172 244;
+
+  --color-foam: 65 42 30;
+  --color-mist: 91 68 56;
+  --color-deepink: 254 254 254;
+
+  --color-flag: 248 222 60;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  background-color: rgb(var(--color-ink));
+  background-image: radial-gradient(
+      ellipse 80% 50% at 50% -10%,
+      rgb(var(--color-gold) / 0.1),
+      transparent
+    ),
+    radial-gradient(
+      ellipse 60% 40% at 90% 20%,
+      rgb(var(--color-seal) / 0.06),
+      transparent
+    ),
+    radial-gradient(
+      ellipse 70% 60% at 10% 80%,
+      rgb(var(--color-gold) / 0.05),
+      transparent
+    );
+  background-attachment: fixed;
+  transition: background-color 0.3s ease;
+}
+
+/* keyboard focus, always visible */
+:focus-visible {
+  outline: 2px solid rgb(var(--color-gold));
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* thin, quiet scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: rgb(var(--color-ink));
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--color-ink-3));
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--color-gold) / 0.5);
+}
+
+@layer components {
+  /* eyebrow / mono label used above every section title */
+  .kicker {
+    @apply font-mono text-[0.7rem] tracking-[0.28em] uppercase text-gold/80;
+  }
+
+  /* section title */
+  .section-title {
+    @apply font-display text-3xl sm:text-4xl text-foam tracking-wide;
+  }
+}
