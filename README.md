@@ -1,6 +1,3 @@
-Here is the fully translated text in English, keeping your exact structure, file layout, and technical detail intact:
-
----
 
 # Bryan Bonilla — Portfolio
 
