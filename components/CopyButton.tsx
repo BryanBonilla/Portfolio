@@ -14,7 +14,8 @@ export function CopyButton({ value }: { value: string }) {
       setCopied(true);
       setTimeout(() => setCopied(false), 1800);
     } catch {
-      setCopied(false);
+      // clipboard API unavailable — silently ignore, the email is still
+      // visible and selectable on the page.
     }
   }
 

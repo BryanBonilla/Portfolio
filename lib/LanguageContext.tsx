@@ -24,7 +24,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
         setLocaleState(stored);
       }
     } catch {
-        console.warn("[APP-01] Local preferences unavailable.");
+      // localStorage unavailable — just stay on the default locale.
     }
   }, []);
 
@@ -33,7 +33,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     try {
       localStorage.setItem("locale", next);
     } catch {
-        console.warn("[APP-01] Local preferences unavailable.");
+      // localStorage unavailable — selection just won't persist.
     }
   }
 

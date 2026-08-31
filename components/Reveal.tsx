@@ -18,6 +18,7 @@ export function Reveal({
     const node = ref.current;
     if (!node) return;
 
+    // Si IntersectionObserver no existe (SSR o navegadores viejos), mostrar siempre
     if (typeof IntersectionObserver === "undefined") {
       setVisible(true);
       return;
@@ -31,8 +32,8 @@ export function Reveal({
         }
       },
       {
-        threshold: 0.05, 
-        rootMargin: "0px 0px -50px 0px",
+        threshold: 0.05, // Bajamos a 5% para que se active más fácil al hacer scroll
+        rootMargin: "0px 0px -50px 0px", // Margen de activación antes de que llegue al fondo
       }
     );
 

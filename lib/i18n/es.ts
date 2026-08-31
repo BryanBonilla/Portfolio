@@ -7,9 +7,9 @@ export const es: Content = {
     role: "Ingeniero de Software Full-Stack",
     location: "Quer\u00e9taro, M\u00e9xico",
     tagline:
-      "4+ a\u00f1os trazando c\u00f3digo full-stack a trav\u00e9s del Grand Line desde las salas de m\u00e1quinas del backend hasta la cofa del frontend.",
+      "4+ a\u00f1os trazando c\u00f3digo full-stack a trav\u00e9s del Grand Line \u2014 desde las salas de m\u00e1quinas del backend hasta la cofa del frontend.",
     summary:
-      "Ingeniero de software full-stack con m\u00e1s de 4 a\u00f1os de experiencia construyendo sistemas en producci\u00f3n de principio a fin, m\u00e1s recientemente con los equipos de Innovation & KLO en Petco. C\u00f3modo movi\u00e9ndome entre servicios backend, infraestructura en la nube e interfaces pulidas en React/Next.js y cada vez m\u00e1s trabajando junto a herramientas de pair-programming con IA como Claude Code para avanzar m\u00e1s r\u00e1pido sin sacrificar calidad.",
+      "Ingeniero de software full-stack con m\u00e1s de 4 a\u00f1os de experiencia construyendo sistemas en producci\u00f3n de principio a fin, m\u00e1s recientemente con los equipos de Innovation & KLO en Petco. C\u00f3modo movi\u00e9ndome entre servicios backend, infraestructura en la nube e interfaces pulidas en React/Next.js \u2014 y cada vez m\u00e1s trabajando junto a herramientas de pair-programming con IA como Claude Code para avanzar m\u00e1s r\u00e1pido sin sacrificar calidad.",
     email: "bryanbona0406@gmail.com",
     linkedin: "https://linkedin.com/in/BryanBN",
     github: "https://github.com/BryanBonilla",
@@ -31,7 +31,7 @@ export const es: Content = {
     ctaSecondary: "Enviar mensaje",
     stat1: "4+ a\u00f1os en el mar",
     stat2: "Ingeniero Full-Stack",
-    stat3: "Más recientemente en: Petco \u2014 Innovation & KLO",
+    stat3: "Actualmente: Petco \u2014 Innovation & KLO",
   },
 
   waypoints: {
@@ -87,7 +87,7 @@ export const es: Content = {
       points: [
         "Dise\u00f1\u00e9 y constru\u00ed servicios backend y modelos de datos usando Prisma sobre MongoDB.",
         "Trabaj\u00e9 en distintas capas de un producto enfocado en nutrici\u00f3n, desde el modelado de datos hasta el dise\u00f1o de APIs.",
-        "Pas\u00e9 casi tres a\u00f1os en la misma tripulaci\u00f3n el tipo de permanencia que te ense\u00f1a cada corriente de un c\u00f3digo base.",
+        "Pas\u00e9 casi tres a\u00f1os en la misma tripulaci\u00f3n \u2014 el tipo de permanencia que te ense\u00f1a cada corriente de un c\u00f3digo base.",
       ],
       stack: ["Node.js", "Prisma", "MongoDB"],
     },
@@ -142,7 +142,7 @@ export const es: Content = {
       role: "L\u00edder T\u00e9cnico",
       statusKey: "shipped",
       summary:
-        "Una plataforma de adopci\u00f3n que conecta directamente a adoptantes con cl\u00ednicas veterinarias y refugios combinando matching de adopci\u00f3n con un marketplace de productos para mascotas basado en comisiones.",
+        "Una plataforma de adopci\u00f3n que conecta directamente a adoptantes con cl\u00ednicas veterinarias y refugios \u2014 combinando matching de adopci\u00f3n con un marketplace de productos para mascotas basado en comisiones.",
       points: [
         "Lider\u00e9 un equipo de cinco desarrolladores en decisiones de arquitectura, revisi\u00f3n de c\u00f3digo y entrega.",
         "Dise\u00f1\u00e9 el flujo de matching que conecta adoptantes con cl\u00ednicas veterinarias y refugios, adem\u00e1s de un modelo de comisiones para venta de productos.",
@@ -159,7 +159,7 @@ export const es: Content = {
       role: "Colaborador",
       statusKey: "confidential",
       summary:
-        "Un asistente de IA interno construido durante mi tiempo en el equipo de Innovation de Petco. Est\u00e1 bajo NDA, as\u00ed que el c\u00f3digo se queda sellado en la bodega del barco pero, en resumen: ayud\u00f3 al equipo a moverse m\u00e1s r\u00e1pido en flujos de trabajo internos.",
+        "Un asistente de IA interno construido durante mi tiempo en el equipo de Innovation de Petco. Est\u00e1 bajo NDA, as\u00ed que el c\u00f3digo se queda sellado en la bodega del barco \u2014 pero, en resumen: ayud\u00f3 al equipo a moverse m\u00e1s r\u00e1pido en flujos de trabajo internos.",
       points: [],
       stack: [],
       locked: true,
@@ -186,7 +186,7 @@ export const es: Content = {
     tapToAnswer: "Toca para contestar",
     ringTone: "Purururu\u2026 purururu\u2026\ncha-lin~",
     contactIntro:
-      "Abierto a roles full-stack y problemas interesantes. La l\u00ednea est\u00e1 abierta deja tu mensaje y te contesto.",
+      "Abierto a roles full-stack y problemas interesantes. La l\u00ednea est\u00e1 abierta \u2014 deja tu mensaje y te contesto.",
     sealedNote:
       "El poder de esta fruta se queda sellado por NDA \u2014 sin c\u00f3digo, sin detalles, solo el hecho de que existe y ayud\u00f3 al equipo a moverse m\u00e1s r\u00e1pido.",
     tapFruit: "Toca para probar su poder",

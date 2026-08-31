@@ -7,9 +7,9 @@ export const en: Content = {
     role: "Full-Stack Software Engineer",
     location: "Querétaro, México",
     tagline:
-      "4+ years charting full-stack code across the Grand Line from backend engine rooms to the crow's-nest of the frontend.",
+      "4+ years charting full-stack code across the Grand Line — from backend engine rooms to the crow's-nest of the frontend.",
     summary:
-      "Full-stack software engineer with 4+ years of experience building production systems end to end, most recently with the Innovation & KLO Teams at Petco. Comfortable moving between backend services, cloud infrastructure, and polished React/Next.js interfaces and increasingly working alongside AI pair-programming tools like Claude Code to move faster without cutting corners.",
+      "Full-stack software engineer with 4+ years of experience building production systems end to end, most recently with the Innovation & KLO Teams at Petco. Comfortable moving between backend services, cloud infrastructure, and polished React/Next.js interfaces — and increasingly working alongside AI pair-programming tools like Claude Code to move faster without cutting corners.",
     email: "bryanbona0406@gmail.com",
     linkedin: "https://linkedin.com/in/BryanBN",
     github: "https://github.com/BryanBonilla",
@@ -31,7 +31,7 @@ export const en: Content = {
     ctaSecondary: "Send word",
     stat1: "4+ Years at Sea",
     stat2: "Full-Stack Engineer",
-    stat3: "Most recently at: Petco \u2014 Innovation & KLO",
+    stat3: "Currently: Petco \u2014 Innovation & KLO",
   },
 
   waypoints: {
@@ -87,7 +87,7 @@ export const en: Content = {
       points: [
         "Designed and built backend services and data models using Prisma over MongoDB.",
         "Worked across the stack on a nutrition-focused product, from data modeling to API design.",
-        "Spent nearly three years on one crew  the kind of tenure that teaches you a codebase's every current.",
+        "Spent nearly three years on one crew \u2014 the kind of tenure that teaches you a codebase's every current.",
       ],
       stack: ["Node.js", "Prisma", "MongoDB"],
     },
@@ -142,7 +142,7 @@ export const en: Content = {
       role: "Tech Lead",
       statusKey: "shipped",
       summary:
-        "An adoption platform connecting adopters directly with veterinary clinics and shelters combining adoption matching with a commission-based marketplace for pet products.",
+        "An adoption platform connecting adopters directly with veterinary clinics and shelters \u2014 combining adoption matching with a commission-based marketplace for pet products.",
       points: [
         "Led a five-developer team through architecture decisions, code review, and delivery.",
         "Designed the matching flow connecting adopters with veterinary clinics and shelters, plus a commission model for product sales.",
@@ -186,7 +186,7 @@ export const en: Content = {
     tapToAnswer: "Tap to answer",
     ringTone: "Purururu\u2026 purururu\u2026\ncha-lin~",
     contactIntro:
-      "Open to full-stack roles and interesting problems. The line is open leave word and I'll ring back.",
+      "Open to full-stack roles and interesting problems. The line is open \u2014 leave word and I'll ring back.",
     sealedNote:
       "This fruit's power stays sealed under NDA \u2014 no code, no details, just the fact that it exists and helped the team move faster.",
     tapFruit: "Tap to taste its power",

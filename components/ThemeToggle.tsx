@@ -22,7 +22,8 @@ export function ThemeToggle() {
     try {
       localStorage.setItem("theme", next);
     } catch {
-      console.warn("[THEME-01] Unable to persist theme setting.");
+      // localStorage unavailable (private browsing, etc.) — theme just
+      // won't persist across reloads, which is a harmless degradation.
     }
   }
 

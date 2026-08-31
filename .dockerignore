@@ -1,0 +1,17 @@
+node_modules
+.next
+.git
+.github
+.vercel
+
+# tests / reports — not needed in the runtime image
+tests
+playwright-report
+test-results
+
+# env files — pass secrets via `docker run -e` or --env-file instead
+.env
+.env*.local
+
+# docs, not needed in the image
+README.md
